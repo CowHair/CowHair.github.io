@@ -1,0 +1,21 @@
+.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(19rem,100%),1fr)); gap:2rem; }
+.thumb { display:grid; place-items:center; aspect-ratio:16/10; overflow:hidden; margin:0.6rem 0.6rem 0; background:#070c1f; text-decoration:none; }
+.thumb img { width:100%; height:100%; object-fit:cover; }
+.thumb pre { margin:0; color:#8fe3ff; line-height:1.2; }
+.card h3 a { text-decoration:none; }
+.card .learn { margin-top:auto; }
+.card strong { width:100%; border-top:1px dashed #2f4885; padding-top:0.6rem; font-size:0.8rem; color:var(--title); }
+.learn { font-size:0.9rem; color:var(--accent); }
+.detail { max-width:48rem; margin:auto; padding:2rem 5vw 4rem; }
+.detail h1, .detail h2 { line-height:1.25; }
+.detail h1 { font-size:clamp(1.6rem,6vw,2.6rem); margin:1.5rem 0 0.3rem; color:var(--title); }
+.detail h2 { margin-top:2.5rem; font-size:1.25rem; }
+.detail small { color:#8292bb; }
+.detail .lead { font-size:1.1rem; }
+.gallery { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+.gallery figure { flex:0 0 100%; min-width:0; margin:0; scroll-snap-align:start; }
+.gallery img, .gallery video, .gallery iframe { display:block; width:100%; height:min(60vh,26rem); object-fit:contain; background:#070c1f; border:0; }
+.gallery figcaption { padding-top:0.7rem; font-size:0.85rem; color:#8292bb; }
+.arrows { display:flex; justify-content:center; align-items:center; gap:1.5rem; margin-top:1rem; font-size:0.85rem; }
+.arrows button { background:none; border:1px solid #2f4885; color:var(--ink); font:inherit; padding:0.3rem 0.9rem; cursor:pointer; }
+.arrows button:hover { border-color:var(--accent); color:var(--accent); }

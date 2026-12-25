@@ -1,0 +1,46 @@
+#track {
+  height: 1300vh;
+}
+#stage {
+  position: sticky;
+  top: var(--nav);
+  height: calc(100vh - var(--nav));
+  height: calc(100svh - var(--nav));
+  overflow: hidden;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#info {
+  position: absolute;
+  left: 4vw;
+  bottom: 16vh;
+  max-width: min(30rem, 36vw);
+  text-shadow:
+    0 0 12px #000,
+    0 0 4px #000;
+  transition: opacity 0.4s;
+  background: #000c;
+  padding: 0.8rem 1rem;
+}
+#info h1 {
+  margin: 0 0 0.6rem;
+  color: var(--title);
+  font-size: clamp(1.6rem, 3vw, 2.8rem);
+  line-height: 1;
+}
+@media (max-width: 800px) {
+  #info {
+    bottom: 2vh;
+    max-width: 92vw;
+  }
+  #info h1 {
+    font-size: 1.4rem;
+  }
+  #info p {
+    margin: 0.4rem 0;
+    font-size: 0.85rem;
+  }
+}

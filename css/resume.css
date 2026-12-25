@@ -1,0 +1,4 @@
+.resume img { display:block; width:100%; margin-top:1.5rem; border:0; }
+.hotlink { color:var(--accent); }
+.resume .actions { display:flex; flex-wrap:wrap; gap:0.8rem; margin:0; }
+.milkyway { position:fixed; inset:0; width:100%; height:100%; z-index:-1; pointer-events:none; }

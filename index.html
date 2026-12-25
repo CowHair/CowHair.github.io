@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Zoey Cheang, engineering portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/journey.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+  </head>
+  <body id="top">
+    <nav>
+      <a class="home" href="#top"
+        ><span class="full">Zoey Cheang</span><span class="short">ZC</span></a
+      ><a href="#projects">Projects</a><a href="#experience">Experience</a
+      ><a href="resume.html">Resume</a><a href="#contact">Contact</a>
+    </nav>
+    <div id="track">
+      <div id="stage">
+        <canvas
+          role="img"
+          aria-label="An animated space journey drawn in text characters"
+        ></canvas>
+        <div id="info" aria-live="polite">
+          <h1></h1>
+          <p></p>
+          <a></a>
+        </div>
+      </div>
+    </div>
+    <div id="projects-slot"></div>
+    <div id="experience-slot"></div>
+    <div id="contact-slot"></div>
+    <canvas class="horizon" role="img" aria-label="The top of the Earth drawn in text characters"></canvas>
+    <script src="js/projects-data.js"></script>
+    <script src="sections/projects.js"></script>
+    <script src="sections/experience.js"></script>
+    <script src="sections/contact.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/shapes.js"></script>
+    <script src="js/scenes/satellite.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/scenes/euclid.js"></script>
+    <script src="js/scenes/earth.js"></script>
+    <script src="js/scenes/blackhole.js"></script>
+    <script src="js/data/land.js"></script>
+    <script src="js/story.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/horizon.js"></script>
+    <script src="js/artemis.js"></script>
+  </body>
+</html>
